@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: #2563eb;
+  --color-primary-light: #3b82f6;
+  --color-status-unknown: #9ca3af;
+  --color-status-learning: #f59e0b;
+  --color-status-known: #22c55e;
+}
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #e2e8f0;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  padding-bottom: 4.5rem;
+}
+
+/* Georgian text should be large and clear */
+.ka-text {
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+.ka-text-lg {
+  font-size: 1.75rem;
+  line-height: 1.4;
+}
+
+.ka-text-xl {
+  font-size: 2.25rem;
+  line-height: 1.3;
+}
