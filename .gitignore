@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Raw data (large files, re-downloadable)
+data/raw/
+data/output/
+
+# Environment
+.env
+backend/.env
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
